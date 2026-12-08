@@ -12,8 +12,11 @@ OUT = SITE / "assets" / "presskit.zip"
 FACTS = """Smash & Settle
 by Bad Rock Studio (Istanbul)
 
-Release: coming soon, on Steam
-Platform: Windows PC (Steam)
+Release: January 18, 2027, in Early Access on Steam
+Early Access: about three months before the full release
+Platforms: Windows, macOS and Linux (Steam), Steam Deck
+Demo: out now, on the Steam page (Windows, Linux) and in the browser on itch.io:
+      https://tyroooo.itch.io/smash-and-settle
 Interface languages: English, German, French, Spanish, Brazilian Portuguese, Russian,
 Turkish, Japanese, Korean, Simplified Chinese, Thai
 Contact: contact@badrockstudios.com
