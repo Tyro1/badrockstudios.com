@@ -30,25 +30,24 @@ and kitchens, give every villager a job and let your islands run themselves. Whe
 corruption creeps in, gather your soldiers and clear its dungeon.
 
 Click everything
-Trees, rocks, ore veins, giant chests that fall from the sky. Hit them yourself and sweep
-the loot up with your cursor.
+Hit trees, rocks, ore veins and the odd giant chest until they crack, then sweep up the
+loot.
 
 Hand the work over
-Give each villager a job and step back. They chop, mine, gather and haul the loot home on
-their own, and every island you own keeps running while you're away on another.
+Give each villager a job. They chop, mine and carry the loot home on their own, and your
+other islands keep working while you're away.
 
 Buy the next island
-Every island brings new resources, new tools to forge and new trouble.
+Each island has resources the last one didn't, and better tools to forge from them.
 
 Clear the dungeons
-Nobody knows what lives in the dungeons. Only that the creatures keep coming, and the purple
-keeps spreading, one island at a time. Gather your soldiers, pull the lever and break the
-heart at the bottom of the dungeon.
+Creatures pour out of the dungeons and the purple spreads from island to island. Send your
+soldiers in and clear them room by room.
 
 Features
 - Active when you want, idle when you don't
-- No prestige, no resets: every island you buy stays yours
-- Skills that add new behaviours, not just bigger numbers
+- No prestige or resets. Every island you buy stays yours
+- Skills that change how you play, like a frenzy that doubles your loot
 - Puzzles, blessing shrines and villagers who want their lost things back
 
 Pixel art: scale screenshots by whole numbers with nearest-neighbour filtering only,
